@@ -1,0 +1,21 @@
+{
+  "name": "offensive-security",
+  "version": "1.0.0",
+  "description": "Authorized offensive security skills: scoping, threat modeling, adversary emulation, and purple team validation",
+  "author": {
+    "name": "local"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Offensive Security",
+    "shortDescription": "Process and governance for authorized offensive security work",
+    "longDescription": "Skills for scoping authorized engagements, modeling threats before code, emulating adversaries against objectives with minimal impact, and validating detection and response.",
+    "developerName": "local",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "Help me scope an authorized security assessment.",
+      "Threat model this feature before we write it."
+    ]
+  }
+}

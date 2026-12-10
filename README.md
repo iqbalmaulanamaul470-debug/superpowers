@@ -27,6 +27,7 @@ Superpowers is a complete software development methodology for your coding agent
 - [When Something Goes Wrong](#when-something-goes-wrong)
 - [Community](#community)
 - [What's Inside](#whats-inside)
+- [Offensive security companion](#offensive-security-companion)
 - [Philosophy](#philosophy)
 - [Contributing](#contributing)
 - [Updating](#updating)
@@ -363,6 +364,23 @@ Superpowers is built by [Jesse Vincent](https://blog.fsck.com) and the rest of t
 **Meta**
 - **writing-skills** - Create new skills following best practices (includes testing methodology)
 - **using-superpowers** - Introduction to the skills system
+
+## Offensive security companion
+
+Superpowers core stays language-agnostic engineering workflow. The four offensive security skills are domain-specific, so they ship as a separate plugin bundle in [`offensive-security/`](offensive-security/) rather than in core, per the contribution policy in `AGENTS.md`.
+
+| Skill | Use when |
+|---|---|
+| `red-team-engagement` | Before any testing: written scope, named authority, rules of engagement, stop conditions, verified cleanup |
+| `threat-modeling` | Before code: adversaries, concrete attack paths, abuse-case tests, control failure modes |
+| `adversary-emulation` | During an authorized engagement: objective per step, evidence, least invasive path, cleanup record |
+| `purple-team-validation` | After or between engagements: baseline, detection and response timeline, gap ownership, retest |
+
+The bundle is process and governance only. It contains no exploit commands, payloads, or intrusion playbooks.
+
+Install by publishing the directory as a git remote and running `hermes plugins install <git-url> --enable`, or by copying `offensive-security/skills/*` into your runtime's skills directory (on Hermes, `~/.hermes/skills/offensive-security/`).
+
+The rule that does not change: no authorization, no testing.
 
 ## Philosophy
 

@@ -1,0 +1,5 @@
+name: offensive-security
+kind: standalone
+version: 1.0.0
+description: Authorized offensive security skills for engagement scoping, threat modeling, adversary emulation, and purple team validation
+author: local
