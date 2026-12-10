@@ -15,13 +15,22 @@ This is a process and governance plugin. It intentionally contains no exploit co
 
 ## Install
 
-Hermes, from this directory:
+Hermes, from this repository:
 
 ```bash
-hermes plugins install ./offensive-security --enable
+hermes plugins install https://github.com/iqbalmaulanamaul470-debug/offensive-security.git --enable
 ```
 
-Or from a git URL / `owner/repo` once this is published. Other runtimes can point at `skills/` directly, since each skill is a self-contained `SKILL.md` with frontmatter.
+Then make sure the skills are visible to the runtime. Hermes lists skills from its own skills directory, so if the four do not appear after installing the plugin, copy them:
+
+```bash
+mkdir -p ~/.hermes/skills/offensive-security
+cp -r skills/* ~/.hermes/skills/offensive-security/
+```
+
+Check with `hermes skills list`; each should show source `offensive-security` and status `enabled`.
+
+Other runtimes can point at `skills/` directly, since each skill is a self-contained `SKILL.md` with frontmatter.
 
 ## Guardrails
 
